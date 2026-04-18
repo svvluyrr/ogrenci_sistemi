@@ -66,7 +66,7 @@ string safeStringInput(string mesaj) {
         getline(cin >> ws, input);  // 🔥 EN KRİTİK FIX
 
         if (!isValidName(input)) {
-            cout << "Hata: sadece harf ve bosluk giriniz!\n";
+            cout << "Hata! Sadece harf girmelisiniz!\n";
         } else {
             return input;
         }
@@ -76,16 +76,16 @@ string safeStringInput(string mesaj) {
 void ogrenciEkle() {
     Ogrenci o;
 
-    o.id = safeLongLongInput("Ogrenci Numarasi (9 haneli): ");
+    o.id = safeLongLongInput("Öğrenci Numarası: ");
 
     if (o.id < 100000000 || o.id > 999999999) {
-        cout << "Hata: 9 haneli olmali!\n";
+        cout << "Hata! Öğrenci numarası 9 haneli olmalı.\n";
         return;
     }
 
     for (auto &x : ogrenciler) {
         if (x.id == o.id) {
-            cout << "Hata: bu numara zaten var!\n";
+            cout << "Hata! Bu numaraya ait öğrenci var.\n";
             return;
         }
     }

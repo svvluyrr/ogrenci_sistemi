@@ -2,11 +2,25 @@
 #include <vector>
 #include <limits>
 #include <cctype>
+#include <sqlite3.h>
 #include "ogrenci.h"
 
 using namespace std;
-
+sqlite3 *db;
 vector<Ogrenci> ogrenciler;
+void dbBaglan() {
+    int rc = sqlite3_open("ogrenci.db", &db);
+
+    if (rc) {
+        cout << "Veritabani baglanti hatasi\n";
+    } else {
+        cout << "Veritabani baglandi\n";
+    }
+}
+
+
+
+
 long long safeLongLongInput(string mesaj) {
     long long x;
 

@@ -4,6 +4,7 @@
 #include <string>
 using namespace std;
 
+
 struct Ogrenci {
     long long id;   // 9 haneli öğrenci numarası
     string ad;
@@ -19,6 +20,7 @@ void ogrenciSil(long long id);
 void ogrenciGuncelle(long long id);
 void ogrenciAra();
 void sinifOrtalamasi();
+void dbBaglan();
 
 // input fonksiyonları
 long long safeLongLongInput(string mesaj);

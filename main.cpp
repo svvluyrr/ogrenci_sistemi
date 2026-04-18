@@ -4,6 +4,9 @@
 using namespace std;
 
 int main() {
+
+    dbBaglan();   // 🔥 EN BAŞTA
+
     int secim;
     long long id;
 

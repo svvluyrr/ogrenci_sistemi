@@ -89,16 +89,22 @@ void ogrenciEkle() {
             return;
         }
     }
-
     o.ad = safeStringInput("Ad: ");
     o.soyad = safeStringInput("Soyad: ");
     o.vize = safeIntInput("Vize: ");
     o.final = safeIntInput("Final: ");
 
+    
     ogrenciler.push_back(o);
 
     // 🔥 SADE OUTPUT
     cout << o.ad << " " << o.soyad << " adlı öğrenci listeye eklendi.\n";
+}
+//öğrenci durumu hesapla
+string durumHesapla(float ort) {
+    if (ort < 50) return "Kaldı";
+    else if (ort < 70) return "Geçti";
+    else return "Başarılı";
 }
 //öğrenci listeleme
 void ogrencileriListele() {
